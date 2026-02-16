@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activité 1 : Positions Relatives</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn">← Menu</a>
+        <h1>Activité 1 : Positions Relatives</h1>
+        <div class="theme-switch-wrapper">
+            <span>Jour</span>
+            <label class="theme-switch"><input type="checkbox" id="checkbox"><div class="slider round"></div></label>
+            <span>Nuit</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div id="activity-panel">
+            <!-- Barre Fixe -->
+            <div class="progress-container"><div id="progress-bar"></div></div>
+            
+            <!-- Contenu Scrollable -->
+            <div class="panel-content-scroll">
+                <h2 id="question-title">Question 1</h2>
+                <p id="question-text">Chargement...</p>
+                <div id="options-container" class="options-grid"></div>
+                <p id="feedback-message" aria-live="polite"></p>
+                <div class="actions-container">
+                    <button id="next-btn" class="btn-secondary" style="display:none; width:100%;">Suivant</button>
+                </div>
+            </div>
+        </div>
+        <div id="geogebra-container"></div>
+    </main>
+
+    <script src="script_droites.js"></script>
+</body>
+</html>

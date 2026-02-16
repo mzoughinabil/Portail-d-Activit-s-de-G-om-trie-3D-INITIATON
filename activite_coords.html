@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activité 2 : Coordonnées</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="back-btn">← Menu</a>
+        <h1>Activité 2 : Coordonnées</h1>
+        <div class="theme-switch-wrapper">
+            <span>Jour</span>
+            <label class="theme-switch"><input type="checkbox" id="checkbox"><div class="slider round"></div></label>
+            <span>Nuit</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div id="activity-panel">
+            <!-- Barre Fixe -->
+            <div class="progress-container"><div id="progress-bar"></div></div>
+            
+            <!-- Contenu Scrollable -->
+            <div class="panel-content-scroll">
+                <h2>Placer le sommet <span id="point-name">C</span></h2>
+                <p>Entrez les coordonnées du sommet demandé.</p>
+                <div class="coord-inputs">
+                    <div class="coord-input"><label>x:</label><input type="number" id="x-coord" step="0.5"></div>
+                    <div class="coord-input"><label>y:</label><input type="number" id="y-coord" step="0.5"></div>
+                    <div class="coord-input"><label>z:</label><input type="number" id="z-coord" step="0.5"></div>
+                </div>
+                <button id="verify-btn">Vérifier</button>
+                <p id="feedback-message" aria-live="polite"></p>
+                <div class="actions-container">
+                    <button id="help-btn" class="btn-secondary">Aide (<span id="help-count">2</span>)</button>
+                    <button id="skip-btn" class="btn-secondary">Passer</button>
+                </div>
+            </div>
+        </div>
+        <div id="geogebra-container"></div>
+    </main>
+    <script src="script_coords.js"></script>
+</body>
+</html>
